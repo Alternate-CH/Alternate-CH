@@ -8,7 +8,6 @@ I am a student self-taught developer. Right now I'm still a beginner developer a
 - 🔭 **Currently building:** [`callradius-mcp`](https://github.com/Alternate-CH/callradius-mcp) — a local-first codebase intelligence CLI & MCP server using WASM Tree-sitter ASTs and SQLite to trace dependencies and blast radius within tight token budgets.
 - 🏎️ **Hosting & Modding:** Custom private server forks and binary/texture pipelines for arcade emulation.
 - 🤖 **Local AI:** Benchmarking quantized sub-4B models via Ollama and local tool-calling agents.
-- ⚡ **Philosophy:** Self-host first, optimize for tight RAM and token ceilings, and inspect the stack trace.
 
 ---
 
