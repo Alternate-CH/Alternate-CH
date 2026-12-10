@@ -43,8 +43,6 @@ Student developer tinkering with low-level systems, local-first developer toolin
 
 ### 📊 GitHub Telemetry
 
-### 📊 GitHub Telemetry
-
 <div align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
+  <img src="./github-metrics.svg" alt="GitHub Metrics" width="520" />
 </div>
