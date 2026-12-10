@@ -3,7 +3,7 @@
 </div>
 
 ### `$ whoami`
-Student developer tinkering with low-level systems, local-first developer tooling, private arcade server infrastructure, and running open-weight models on constrained hardware.
+I am a student self-taught developer. Right now I'm still a beginner developer and each day, I learn new things about development. I can make an arcade server re implementation and a local-first codebase intelligence CLI & MCP server with the assist of AI.
 
 - 🔭 **Currently building:** [`callradius-mcp`](https://github.com/Alternate-CH/callradius-mcp) — a local-first codebase intelligence CLI & MCP server using WASM Tree-sitter ASTs and SQLite to trace dependencies and blast radius within tight token budgets.
 - 🏎️ **Hosting & Modding:** Custom private server forks and binary/texture pipelines for arcade emulation.
