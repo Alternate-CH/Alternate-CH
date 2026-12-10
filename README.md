@@ -43,7 +43,8 @@ Student developer tinkering with low-level systems, local-first developer toolin
 
 ### 📊 GitHub Telemetry
 
+### 📊 GitHub Telemetry
+
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Alternate-CH&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alternate-CH&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
 </div>
